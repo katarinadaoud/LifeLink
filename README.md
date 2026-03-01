@@ -1,15 +1,15 @@
-HomeCare App
+#HomeCare App
 Our application is a full-stack healthcare management system built as a project in Webprogrammering at OsloMet. The application allows administrators, employees and patients to manage appointments, medications, and personal information using a role-based access model that controls what each user can see and do. We have built this with React + TypeScript on the frontend and .Net8 Web API on the backend.
 
-TECH STACK
+##TECH STACK
 Frontend: React + TypeScript Vite React Bootstrap React Router JWT authentication Axios
 
-Backend: Node.js 22.19.0 .NET 8 Web Api Entity Framework Core 8 Framework Core Tools 10.0.0 SQLite database ASP.NET Identity Repository and Service architecture Automapper
+##Backend: Node.js 22.19.0 .NET 8 Web Api Entity Framework Core 8 Framework Core Tools 10.0.0 SQLite database ASP.NET Identity Repository and Service architecture Automapper
 
-PROJECT STRUCTURE
+##PROJECT STRUCTURE
 Frontend (/homecare) src/
 
-appintments/
+appointments/
 assets/
 auth/
 emergency/
@@ -63,7 +63,7 @@ The project includes a dedicated test project: /Homecare.Api.Tests The group imp
 
 RUNNING THE UNIT TESTS cd Homecare.Api.Tests dotnet test
 
-FEATURES
+##FEATURES
 Patients:
 
 Create, update, delete patient
